@@ -78,6 +78,31 @@ tr {
     transform: translateX(0);
   }
 }
+#background {
+  fill: #00000000;
+  stroke: #8B8B8B22;
+}
+
+th, h2 {
+  color: rgb(72, 148, 224);
+  fill: rgb(72, 148, 224);
+}
+
+td, .lang, .percent {
+  color: rgb(145, 145, 145);
+}
+
+.octicon {
+  fill: rgb(139, 139, 139);
+}
+
+.progress {
+  background-color: #00000000;
+}
+
+.progress-item {
+  outline: 2px solid transparent;
+}
 </style>
 <g>
 <rect x="5" y="5" id="background" />
