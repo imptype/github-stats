@@ -269,7 +269,10 @@ pub fn main(init: std.process.Init) !void {
     defer aggregate_stats.languages.deinit(allocator);
     defer aggregate_stats.language_colors.deinit(allocator);
     for (stats.repositories) |repository| {
-        if (glob.matchAny(exclude_repos orelse &.{}, repository.name) or
+        if (!(repository.name.len > stats.user.len and
+            repository.name[stats.user.len] == '/' and
+            std.ascii.startsWithIgnoreCase(repository.name, stats.user)) or
+            glob.matchAny(exclude_repos orelse &.{}, repository.name) or
             (args.exclude_private and repository.private))
         {
             continue;
