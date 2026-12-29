@@ -159,25 +159,25 @@ td, .lang, .percent {
 <span class="progress">
 <span style="
   background-color: #3572A5; 
-  width: 40.431%;
+  width: 40.579%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 31.544%;
+  width: 31.466%;
 " class="progress-item"></span><span style="
   background-color: #00A2FF; 
-  width: 22.771%;
+  width: 22.715%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 2.832%;
+  width: 2.825%;
 " class="progress-item"></span><span style="
   background-color: #000080; 
-  width: 0.916%;
+  width: 0.913%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 0.873%;
+  width: 0.871%;
 " class="progress-item"></span><span style="
   background-color: #427819; 
-  width: 0.391%;
+  width: 0.390%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
   width: 0.127%;
@@ -207,7 +207,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">40.43%</span>
+  <span class="percent">40.58%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -223,7 +223,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C</span>
-  <span class="percent">31.54%</span>
+  <span class="percent">31.47%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -239,7 +239,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Luau</span>
-  <span class="percent">22.77%</span>
+  <span class="percent">22.71%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -255,7 +255,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Zig</span>
-  <span class="percent">2.83%</span>
+  <span class="percent">2.82%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -271,7 +271,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Lua</span>
-  <span class="percent">0.92%</span>
+  <span class="percent">0.91%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
