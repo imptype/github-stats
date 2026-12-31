@@ -159,22 +159,22 @@ td, .lang, .percent {
 <span class="progress">
 <span style="
   background-color: #3572A5; 
-  width: 40.597%;
+  width: 40.617%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 31.457%;
+  width: 31.439%;
 " class="progress-item"></span><span style="
   background-color: #00A2FF; 
-  width: 22.708%;
+  width: 22.695%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 2.824%;
+  width: 2.822%;
 " class="progress-item"></span><span style="
   background-color: #000080; 
-  width: 0.913%;
+  width: 0.925%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 0.871%;
+  width: 0.870%;
 " class="progress-item"></span><span style="
   background-color: #427819; 
   width: 0.389%;
@@ -207,7 +207,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">40.60%</span>
+  <span class="percent">40.62%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -223,7 +223,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C</span>
-  <span class="percent">31.46%</span>
+  <span class="percent">31.44%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -239,7 +239,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Luau</span>
-  <span class="percent">22.71%</span>
+  <span class="percent">22.70%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -271,7 +271,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Lua</span>
-  <span class="percent">0.91%</span>
+  <span class="percent">0.93%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
