@@ -159,28 +159,28 @@ td, .lang, .percent {
 <span class="progress">
 <span style="
   background-color: #3572A5; 
-  width: 40.617%;
+  width: 40.843%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 31.439%;
+  width: 31.319%;
 " class="progress-item"></span><span style="
   background-color: #00A2FF; 
-  width: 22.695%;
+  width: 22.609%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 2.822%;
+  width: 2.812%;
 " class="progress-item"></span><span style="
   background-color: #000080; 
-  width: 0.925%;
+  width: 0.922%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 0.870%;
+  width: 0.867%;
 " class="progress-item"></span><span style="
   background-color: #427819; 
-  width: 0.389%;
+  width: 0.388%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.127%;
+  width: 0.126%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
   width: 0.081%;
@@ -207,7 +207,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">40.62%</span>
+  <span class="percent">40.84%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -223,7 +223,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C</span>
-  <span class="percent">31.44%</span>
+  <span class="percent">31.32%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -239,7 +239,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Luau</span>
-  <span class="percent">22.70%</span>
+  <span class="percent">22.61%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -255,7 +255,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Zig</span>
-  <span class="percent">2.82%</span>
+  <span class="percent">2.81%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -271,7 +271,7 @@ td, .lang, .percent {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Lua</span>
-  <span class="percent">0.93%</span>
+  <span class="percent">0.92%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
